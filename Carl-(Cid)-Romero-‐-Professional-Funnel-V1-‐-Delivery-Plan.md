@@ -1,4 +1,4 @@
-Focus: Clarity + CTA.
+Focus: Clarity + CTA.  
 _Just one page with 5 sections._
 
 ## Section 1 — Hero
