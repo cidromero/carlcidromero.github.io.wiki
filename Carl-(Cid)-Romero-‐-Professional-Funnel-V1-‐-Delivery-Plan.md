@@ -1,5 +1,3 @@
-# Carl (Cid) Romero - Professional Funnel V1 - Delivery Plan
-
 Focus: Clarity + CTA.
 _Just one page with 5 sections._
 
